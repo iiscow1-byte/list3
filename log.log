@@ -1,0 +1,1052 @@
+2026-04-27T20:11:34.985023162Z [inf]  
+2026-04-27T20:11:34.985025899Z [inf]    [2m2026-04-27T20:11:27.937100Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.985029299Z [inf]  [0m
+2026-04-27T20:11:34.985032069Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.985034936Z [inf]  
+2026-04-27T20:11:34.985037716Z [inf]    [2m2026-04-27T20:11:27.937172Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.985040514Z [inf]  [0m
+2026-04-27T20:11:34.987195092Z [inf]  [0m
+2026-04-27T20:11:34.987200031Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.987202397Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.987206224Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.987210624Z [inf]      [2;3mat[0m src/main.rs:88
+2026-04-27T20:11:34.987211023Z [inf]  
+2026-04-27T20:11:34.987217182Z [inf]  
+2026-04-27T20:11:34.987218087Z [inf]  
+2026-04-27T20:11:34.987218267Z [inf]    [2m2026-04-27T20:11:32.824170Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.987221277Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.987224737Z [err]  
+2026-04-27T20:11:34.987226164Z [inf]  [0m
+2026-04-27T20:11:34.987226864Z [inf]    [2m2026-04-27T20:11:32.824170Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.987231836Z [inf]  
+2026-04-27T20:11:34.987232115Z [err]  thread 'main' (1) panicked at src/app_data/db.rs:45:10:
+2026-04-27T20:11:34.987234669Z [inf]  [0m
+2026-04-27T20:11:34.987238741Z [err]  Failed to create db pool: Error(Some("could not translate host name \"db\" to address: Name or service not known\n"))
+2026-04-27T20:11:34.987238940Z [inf]    [2m2026-04-27T20:11:32.824170Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.987242928Z [err]  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-04-27T20:11:34.987246259Z [inf]    [2m2026-04-27T20:11:32.749693Z[0m [32m INFO[0m [1;32maredl_backend[0m[32m: [32mInitializing...[0m
+2026-04-27T20:11:34.989279917Z [inf]  
+2026-04-27T20:11:34.989280488Z [inf]  [0m
+2026-04-27T20:11:34.989285574Z [inf]    [2m2026-04-27T20:11:32.824780Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.989288883Z [inf]  [0m
+2026-04-27T20:11:34.989291683Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.989294597Z [inf]  
+2026-04-27T20:11:34.989297763Z [inf]    [2m2026-04-27T20:11:32.824801Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.989301386Z [inf]  [0m
+2026-04-27T20:11:34.989304183Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.989307120Z [inf]  
+2026-04-27T20:11:34.989309857Z [inf]    [2m2026-04-27T20:11:32.824818Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.989312438Z [inf]  [0m
+2026-04-27T20:11:34.989315187Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.989317837Z [inf]  
+2026-04-27T20:11:34.989320538Z [inf]    [2m2026-04-27T20:11:32.825104Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.989323242Z [inf]  [0m
+2026-04-27T20:11:34.989327472Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.989330205Z [inf]  
+2026-04-27T20:11:34.989332973Z [inf]    [2m2026-04-27T20:11:32.825135Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991718602Z [inf]  
+2026-04-27T20:11:34.991723391Z [inf]    [2m2026-04-27T20:11:33.224854Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991728725Z [inf]    [2m2026-04-27T20:11:33.224816Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991733545Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.991738096Z [inf]  [0m
+2026-04-27T20:11:34.991742753Z [inf]  
+2026-04-27T20:11:34.991745140Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.991748359Z [inf]    [2m2026-04-27T20:11:32.825169Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991753497Z [inf]  
+2026-04-27T20:11:34.991755917Z [inf]  [0m
+2026-04-27T20:11:34.991760435Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.991763106Z [inf]    [2m2026-04-27T20:11:33.224816Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991767592Z [inf]  
+2026-04-27T20:11:34.991769969Z [inf]  [0m
+2026-04-27T20:11:34.991773641Z [inf]    [2m2026-04-27T20:11:32.825434Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.991777775Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.991779795Z [inf]  [0m
+2026-04-27T20:11:34.991783167Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.991786299Z [inf]  
+2026-04-27T20:11:34.993554691Z [inf]  [0m
+2026-04-27T20:11:34.993559744Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.993564435Z [inf]  
+2026-04-27T20:11:34.993569999Z [inf]    [2m2026-04-27T20:11:33.225218Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.993574891Z [inf]  [0m
+2026-04-27T20:11:34.993580563Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.993585494Z [inf]  
+2026-04-27T20:11:34.993591079Z [inf]    [2m2026-04-27T20:11:33.225227Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.993595578Z [inf]  [0m
+2026-04-27T20:11:34.993600519Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.993604578Z [inf]  
+2026-04-27T20:11:34.993608646Z [inf]    [2m2026-04-27T20:11:33.225251Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.993612870Z [inf]  [0m
+2026-04-27T20:11:34.993617327Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.993621882Z [inf]  
+2026-04-27T20:11:34.993626356Z [inf]    [2m2026-04-27T20:11:33.225485Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.993631013Z [inf]  [0m
+2026-04-27T20:11:34.993635435Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.993641039Z [inf]  
+2026-04-27T20:11:34.993645528Z [inf]    [2m2026-04-27T20:11:33.225507Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995539952Z [inf]  
+2026-04-27T20:11:34.995546366Z [inf]    [2m2026-04-27T20:11:34.025626Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995561470Z [inf]  [0m
+2026-04-27T20:11:34.995569281Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.995573881Z [inf]  
+2026-04-27T20:11:34.995577614Z [inf]    [2m2026-04-27T20:11:33.225559Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995581342Z [inf]  [0m
+2026-04-27T20:11:34.995585174Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.995589459Z [inf]  
+2026-04-27T20:11:34.995593016Z [inf]    [2m2026-04-27T20:11:33.225713Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995596630Z [inf]  [0m
+2026-04-27T20:11:34.995600416Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.995604053Z [inf]  
+2026-04-27T20:11:34.995607668Z [inf]    [2m2026-04-27T20:11:34.025626Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995611052Z [inf]  [0m
+2026-04-27T20:11:34.995614129Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.995617262Z [inf]  
+2026-04-27T20:11:34.995621028Z [inf]    [2m2026-04-27T20:11:34.025626Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.995624071Z [inf]  [0m
+2026-04-27T20:11:34.995627329Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.997806067Z [inf]  
+2026-04-27T20:11:34.997816341Z [inf]    [2m2026-04-27T20:11:34.026516Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.997817770Z [inf]  [0m
+2026-04-27T20:11:34.997823313Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.997826419Z [inf]  
+2026-04-27T20:11:34.997829272Z [inf]    [2m2026-04-27T20:11:34.026039Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.997831950Z [inf]  [0m
+2026-04-27T20:11:34.997834830Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.997837620Z [inf]  
+2026-04-27T20:11:34.997840358Z [inf]    [2m2026-04-27T20:11:34.026073Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.997843133Z [inf]  [0m
+2026-04-27T20:11:34.997845798Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.997848438Z [inf]  
+2026-04-27T20:11:34.997851037Z [inf]    [2m2026-04-27T20:11:34.026092Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.997853824Z [inf]  [0m
+2026-04-27T20:11:34.997856728Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.997859419Z [inf]  
+2026-04-27T20:11:34.997862677Z [inf]    [2m2026-04-27T20:11:34.026465Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.997867077Z [inf]  [0m
+2026-04-27T20:11:34.997869856Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.999882458Z [inf]  [0m
+2026-04-27T20:11:34.999886655Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.999890112Z [inf]  
+2026-04-27T20:11:34.999893502Z [inf]    [2m2026-04-27T20:11:34.026615Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.999896624Z [inf]  [0m
+2026-04-27T20:11:34.999899908Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.999904735Z [inf]  
+2026-04-27T20:11:34.999908853Z [inf]    [2m2026-04-27T20:11:34.026732Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:34.999913213Z [inf]  [0m
+2026-04-27T20:11:34.999916322Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:34.999919300Z [inf]  
+2026-04-27T20:11:35.752538933Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.752547617Z [inf]  
+2026-04-27T20:11:35.752554069Z [inf]    [2m2026-04-27T20:11:35.682944Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.752559485Z [inf]  [0m
+2026-04-27T20:11:35.752566468Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.752571914Z [inf]  
+2026-04-27T20:11:35.752577264Z [inf]    [2m2026-04-27T20:11:35.682977Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.752583002Z [inf]  [0m
+2026-04-27T20:11:35.752589463Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.752620390Z [inf]    [2m2026-04-27T20:11:35.682563Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.752623355Z [inf]  [0m
+2026-04-27T20:11:35.752626601Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.752629822Z [inf]  
+2026-04-27T20:11:35.752633026Z [inf]    [2m2026-04-27T20:11:35.682563Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.752636563Z [inf]  [0m
+2026-04-27T20:11:35.752639307Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.752642592Z [inf]  
+2026-04-27T20:11:35.752645571Z [inf]    [2m2026-04-27T20:11:35.682563Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.752648300Z [inf]  [0m
+2026-04-27T20:11:35.754520209Z [inf]  
+2026-04-27T20:11:35.754524238Z [inf]    [2m2026-04-27T20:11:35.682997Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.754528172Z [inf]  [0m
+2026-04-27T20:11:35.754531655Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.754535432Z [inf]  
+2026-04-27T20:11:35.754538843Z [inf]    [2m2026-04-27T20:11:35.683203Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.754542103Z [inf]  [0m
+2026-04-27T20:11:35.754545785Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.754549025Z [inf]  
+2026-04-27T20:11:35.754552345Z [inf]    [2m2026-04-27T20:11:35.683225Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.754555670Z [inf]  [0m
+2026-04-27T20:11:35.754558646Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.754562200Z [inf]  
+2026-04-27T20:11:35.754565889Z [inf]    [2m2026-04-27T20:11:35.683363Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.754569513Z [inf]  [0m
+2026-04-27T20:11:35.754573023Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.754577145Z [inf]  
+2026-04-27T20:11:35.754580275Z [inf]    [2m2026-04-27T20:11:35.683462Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:35.754583667Z [inf]  [0m
+2026-04-27T20:11:35.756193281Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:35.756197395Z [inf]  
+2026-04-27T20:11:38.937544804Z [inf]    [2m2026-04-27T20:11:38.934935Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.937551582Z [inf]  [0m
+2026-04-27T20:11:38.937555967Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.937561255Z [inf]  
+2026-04-27T20:11:38.937564821Z [inf]    [2m2026-04-27T20:11:38.934941Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.937583222Z [inf]  [0m
+2026-04-27T20:11:38.937587381Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.937592307Z [inf]  
+2026-04-27T20:11:38.937595842Z [inf]    [2m2026-04-27T20:11:38.934947Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.937598969Z [inf]  [0m
+2026-04-27T20:11:38.937602295Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.937605448Z [inf]  
+2026-04-27T20:11:38.937608737Z [inf]    [2m2026-04-27T20:11:38.935378Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.937611960Z [inf]  [0m
+2026-04-27T20:11:38.937615093Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.937618294Z [inf]  
+2026-04-27T20:11:38.937621466Z [inf]    [2m2026-04-27T20:11:38.935436Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.937626161Z [inf]  [0m
+2026-04-27T20:11:38.937629406Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.939761047Z [inf]  [0m
+2026-04-27T20:11:38.939768571Z [inf]  
+2026-04-27T20:11:38.939769207Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.939775604Z [inf]  
+2026-04-27T20:11:38.939776329Z [inf]    [2m2026-04-27T20:11:38.935477Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.939781811Z [inf]  [0m
+2026-04-27T20:11:38.939782046Z [inf]    [2m2026-04-27T20:11:38.935857Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.939786890Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.939787093Z [inf]  [0m
+2026-04-27T20:11:38.939791304Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.939793162Z [inf]  
+2026-04-27T20:11:38.939796997Z [inf]  
+2026-04-27T20:11:38.939798847Z [inf]    [2m2026-04-27T20:11:38.935757Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.939802304Z [inf]    [2m2026-04-27T20:11:38.936069Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.939803981Z [inf]  [0m
+2026-04-27T20:11:38.939808308Z [inf]  [0m
+2026-04-27T20:11:38.939809401Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.939812287Z [inf]  
+2026-04-27T20:11:38.939815276Z [inf]    [2m2026-04-27T20:11:38.935798Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:38.941795780Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:38.941799649Z [inf]  
+2026-04-27T20:11:45.519122898Z [inf]    [2m2026-04-27T20:11:45.502090Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.519133165Z [inf]  [0m
+2026-04-27T20:11:45.519139975Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.519144874Z [inf]  
+2026-04-27T20:11:45.519149058Z [inf]    [2m2026-04-27T20:11:45.502090Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.519152403Z [inf]  [0m
+2026-04-27T20:11:45.519155759Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.519160795Z [inf]  
+2026-04-27T20:11:45.519163893Z [inf]    [2m2026-04-27T20:11:45.502090Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.519168238Z [inf]  [0m
+2026-04-27T20:11:45.519171827Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.519175078Z [inf]  
+2026-04-27T20:11:45.519179593Z [inf]    [2m2026-04-27T20:11:45.502610Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.519183085Z [inf]  [0m
+2026-04-27T20:11:45.519187371Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.519194019Z [inf]  
+2026-04-27T20:11:45.519198390Z [inf]    [2m2026-04-27T20:11:45.502627Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.519203867Z [inf]  [0m
+2026-04-27T20:11:45.519209548Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.521710044Z [inf]  
+2026-04-27T20:11:45.521716974Z [inf]    [2m2026-04-27T20:11:45.502633Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.521721846Z [inf]  [0m
+2026-04-27T20:11:45.521726019Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.521730471Z [inf]  
+2026-04-27T20:11:45.521734397Z [inf]    [2m2026-04-27T20:11:45.502867Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.521738463Z [inf]  [0m
+2026-04-27T20:11:45.521742435Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.521746063Z [inf]  
+2026-04-27T20:11:45.521750412Z [inf]    [2m2026-04-27T20:11:45.503000Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.521753885Z [inf]  [0m
+2026-04-27T20:11:45.521757261Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.521760810Z [inf]  
+2026-04-27T20:11:45.521763920Z [inf]    [2m2026-04-27T20:11:45.503008Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.521767782Z [inf]  [0m
+2026-04-27T20:11:45.521771304Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.521776050Z [inf]  
+2026-04-27T20:11:45.521779901Z [inf]    [2m2026-04-27T20:11:45.503134Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:11:45.521782890Z [inf]  [0m
+2026-04-27T20:11:45.523441743Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:11:45.523445205Z [inf]  
+2026-04-27T20:12:05.518982775Z [inf]    [2m2026-04-27T20:12:00.322253Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.518987266Z [inf]  [0m
+2026-04-27T20:12:05.518990950Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.519001019Z [inf]    [2m2026-04-27T20:12:00.322273Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.519004462Z [inf]  [0m
+2026-04-27T20:12:05.519009882Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.519013859Z [inf]  
+2026-04-27T20:12:05.519018299Z [inf]    [2m2026-04-27T20:12:00.322253Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.519022205Z [inf]  [0m
+2026-04-27T20:12:05.519026712Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.519031479Z [inf]  
+2026-04-27T20:12:05.519039000Z [inf]  [0m
+2026-04-27T20:12:05.519043712Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.519047467Z [inf]  
+2026-04-27T20:12:05.519051614Z [inf]    [2m2026-04-27T20:12:02.053193Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.519059895Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.521126024Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.521130665Z [inf]    [2m2026-04-27T20:12:02.053193Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.521136084Z [inf]  
+2026-04-27T20:12:05.521138753Z [inf]  [0m
+2026-04-27T20:12:05.521143430Z [inf]    [2m2026-04-27T20:12:02.053609Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.521146793Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.521149679Z [inf]  [0m
+2026-04-27T20:12:05.521154881Z [inf]  
+2026-04-27T20:12:05.521157056Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.521170694Z [inf]    [2m2026-04-27T20:12:02.053648Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.521175951Z [inf]  [0m
+2026-04-27T20:12:05.521179783Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.521183257Z [inf]  
+2026-04-27T20:12:05.521194276Z [inf]  [0m
+2026-04-27T20:12:05.523250217Z [inf]    [2m2026-04-27T20:12:03.217030Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.523252573Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.523257662Z [inf]  [0m
+2026-04-27T20:12:05.523260817Z [inf]  
+2026-04-27T20:12:05.523268018Z [err]  
+2026-04-27T20:12:05.523269812Z [inf]  
+2026-04-27T20:12:05.523273061Z [err]  thread 'main' (1) panicked at src/app_data/db.rs:45:10:
+2026-04-27T20:12:05.523276130Z [inf]    [2m2026-04-27T20:12:03.217053Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.523282736Z [inf]  [0m
+2026-04-27T20:12:05.523287855Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.523293399Z [inf]    [2m2026-04-27T20:12:03.215508Z[0m [32m INFO[0m [1;32maredl_backend[0m[32m: [32mInitializing...[0m
+2026-04-27T20:12:05.523303586Z [inf]  
+2026-04-27T20:12:05.523311901Z [inf]  [0m
+2026-04-27T20:12:05.525777569Z [inf]  
+2026-04-27T20:12:05.525787074Z [inf]  [0m
+2026-04-27T20:12:05.525793338Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.525795697Z [inf]    [2m2026-04-27T20:12:03.217582Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.525802656Z [inf]  [0m
+2026-04-27T20:12:05.525803435Z [inf]  
+2026-04-27T20:12:05.525808352Z [inf]  
+2026-04-27T20:12:05.525812245Z [inf]    [2m2026-04-27T20:12:03.217391Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.525816403Z [inf]    [2m2026-04-27T20:12:03.217417Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.525822311Z [inf]  [0m
+2026-04-27T20:12:05.525824844Z [inf]  [0m
+2026-04-27T20:12:05.525829724Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.525833176Z [inf]  
+2026-04-27T20:12:05.525836448Z [inf]  
+2026-04-27T20:12:05.525838218Z [inf]    [2m2026-04-27T20:12:03.217359Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.525842403Z [inf]  [0m
+2026-04-27T20:12:05.527864628Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.527872354Z [inf]  
+2026-04-27T20:12:05.527883980Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.527892311Z [inf]    [2m2026-04-27T20:12:03.217834Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.527896881Z [inf]  [0m
+2026-04-27T20:12:05.527900449Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.527904374Z [inf]  
+2026-04-27T20:12:05.527915895Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.527931204Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.527934727Z [inf]  
+2026-04-27T20:12:05.530481941Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.530486690Z [inf]  
+2026-04-27T20:12:05.530490454Z [inf]    [2m2026-04-27T20:12:03.618434Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.530501577Z [inf]  [0m
+2026-04-27T20:12:05.530506147Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.530509504Z [inf]  
+2026-04-27T20:12:05.530516112Z [inf]  [0m
+2026-04-27T20:12:05.530519242Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.530525383Z [inf]    [2m2026-04-27T20:12:03.618183Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.530537398Z [inf]  [0m
+2026-04-27T20:12:05.530540509Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.530546948Z [inf]    [2m2026-04-27T20:12:03.618216Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.530550172Z [inf]  [0m
+2026-04-27T20:12:05.530553468Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.530564320Z [inf]  [0m
+2026-04-27T20:12:05.532652647Z [inf]  
+2026-04-27T20:12:05.532657907Z [inf]    [2m2026-04-27T20:12:04.478963Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.532676455Z [inf]    [2m2026-04-27T20:12:04.478962Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.532677440Z [inf]  [0m
+2026-04-27T20:12:05.532682141Z [inf]  [0m
+2026-04-27T20:12:05.532685335Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.532687993Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.532693955Z [inf]  
+2026-04-27T20:12:05.532694410Z [inf]  
+2026-04-27T20:12:05.532701921Z [inf]    [2m2026-04-27T20:12:03.618451Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.532708530Z [inf]  [0m
+2026-04-27T20:12:05.532711589Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.532729083Z [inf]  [0m
+2026-04-27T20:12:05.535010773Z [inf]  [0m
+2026-04-27T20:12:05.535015817Z [inf]  [0m
+2026-04-27T20:12:05.535019714Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.535027779Z [inf]  
+2026-04-27T20:12:05.535028963Z [inf]  
+2026-04-27T20:12:05.535032017Z [inf]    [2m2026-04-27T20:12:04.479437Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.535037712Z [inf]    [2m2026-04-27T20:12:04.479859Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.535045690Z [inf]  
+2026-04-27T20:12:05.535052180Z [inf]  [0m
+2026-04-27T20:12:05.535058178Z [inf]  
+2026-04-27T20:12:05.535061085Z [inf]    [2m2026-04-27T20:12:04.479444Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.535063804Z [inf]  [0m
+2026-04-27T20:12:05.535069353Z [inf]  
+2026-04-27T20:12:05.537468051Z [inf]  [0m
+2026-04-27T20:12:05.537476231Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:05.537485782Z [inf]    [2m2026-04-27T20:12:04.479869Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.537491499Z [inf]  [0m
+2026-04-27T20:12:05.537501008Z [inf]  
+2026-04-27T20:12:05.537506065Z [inf]    [2m2026-04-27T20:12:04.480069Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:05.537510669Z [inf]  [0m
+2026-04-27T20:12:05.537520915Z [inf]  
+2026-04-27T20:12:06.080962387Z [inf]    [2m2026-04-27T20:12:06.079636Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.080970468Z [inf]  [0m
+2026-04-27T20:12:06.080975401Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.080985950Z [inf]    [2m2026-04-27T20:12:06.079683Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.080991059Z [inf]  [0m
+2026-04-27T20:12:06.080998159Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.081002813Z [inf]  
+2026-04-27T20:12:06.081008562Z [inf]    [2m2026-04-27T20:12:06.079683Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.081013873Z [inf]  [0m
+2026-04-27T20:12:06.081032437Z [inf]  [0m
+2026-04-27T20:12:06.081036886Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.081041604Z [inf]  
+2026-04-27T20:12:06.081046733Z [inf]    [2m2026-04-27T20:12:06.079964Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.081051875Z [inf]  [0m
+2026-04-27T20:12:06.081060499Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.083379051Z [inf]  [0m
+2026-04-27T20:12:06.083383420Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.083392393Z [inf]  
+2026-04-27T20:12:06.083394242Z [inf]  
+2026-04-27T20:12:06.083404072Z [inf]  [0m
+2026-04-27T20:12:06.083406946Z [inf]  [0m
+2026-04-27T20:12:06.083410659Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.083420921Z [inf]    [2m2026-04-27T20:12:06.080228Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.083422739Z [inf]  
+2026-04-27T20:12:06.083425570Z [inf]  [0m
+2026-04-27T20:12:06.083430778Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:06.083431028Z [inf]    [2m2026-04-27T20:12:06.080350Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.083437055Z [inf]  [0m
+2026-04-27T20:12:06.083437135Z [inf]  
+2026-04-27T20:12:06.083440717Z [inf]    [2m2026-04-27T20:12:06.080280Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:06.085040162Z [inf]  
+2026-04-27T20:12:09.361674848Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.361682983Z [inf]  
+2026-04-27T20:12:09.361687536Z [inf]    [2m2026-04-27T20:12:09.342192Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.361691181Z [inf]  [0m
+2026-04-27T20:12:09.361694668Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.361700039Z [inf]  
+2026-04-27T20:12:09.361703586Z [inf]    [2m2026-04-27T20:12:09.342245Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.361707412Z [inf]  [0m
+2026-04-27T20:12:09.361710960Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.361714016Z [inf]    [2m2026-04-27T20:12:09.341791Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.361717108Z [inf]  [0m
+2026-04-27T20:12:09.361719907Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.361723114Z [inf]  
+2026-04-27T20:12:09.361726560Z [inf]    [2m2026-04-27T20:12:09.341787Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.361729630Z [inf]  [0m
+2026-04-27T20:12:09.361732552Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.361735594Z [inf]  
+2026-04-27T20:12:09.361738548Z [inf]    [2m2026-04-27T20:12:09.341791Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.361741494Z [inf]  [0m
+2026-04-27T20:12:09.363631656Z [inf]    [2m2026-04-27T20:12:09.342514Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.363633904Z [inf]  [0m
+2026-04-27T20:12:09.363637377Z [inf]  [0m
+2026-04-27T20:12:09.363641890Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.363642829Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.363649622Z [inf]  
+2026-04-27T20:12:09.363650137Z [inf]  
+2026-04-27T20:12:09.363655303Z [inf]    [2m2026-04-27T20:12:09.342676Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.363657660Z [inf]    [2m2026-04-27T20:12:09.342494Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.363660500Z [inf]  [0m
+2026-04-27T20:12:09.363664533Z [inf]  [0m
+2026-04-27T20:12:09.363668693Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.363672983Z [inf]  
+2026-04-27T20:12:09.363698067Z [inf]  
+2026-04-27T20:12:09.363702230Z [inf]    [2m2026-04-27T20:12:09.342257Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.363706555Z [inf]  [0m
+2026-04-27T20:12:09.363712376Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.363716425Z [inf]  
+2026-04-27T20:12:09.363720413Z [inf]    [2m2026-04-27T20:12:09.342457Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:09.365630145Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:09.365634147Z [inf]  
+2026-04-27T20:12:16.054734747Z [inf]    [2m2026-04-27T20:12:16.028517Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.054740590Z [inf]  [0m
+2026-04-27T20:12:16.054741064Z [inf]    [2m2026-04-27T20:12:16.028033Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.054746380Z [inf]  [0m
+2026-04-27T20:12:16.054747632Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.054750506Z [inf]  [0m
+2026-04-27T20:12:16.054751516Z [inf]  [0m
+2026-04-27T20:12:16.054756833Z [inf]    [2m2026-04-27T20:12:16.028033Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.054758832Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.054758868Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.054761045Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.054764507Z [inf]  
+2026-04-27T20:12:16.054768771Z [inf]  
+2026-04-27T20:12:16.054770457Z [inf]  
+2026-04-27T20:12:16.054771185Z [inf]  [0m
+2026-04-27T20:12:16.054777026Z [inf]    [2m2026-04-27T20:12:16.028033Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.054779427Z [inf]    [2m2026-04-27T20:12:16.028521Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.054779509Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.054784416Z [inf]  
+2026-04-27T20:12:16.056490464Z [inf]  
+2026-04-27T20:12:16.056494051Z [inf]    [2m2026-04-27T20:12:16.028529Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.056497651Z [inf]  [0m
+2026-04-27T20:12:16.056500646Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.056504454Z [inf]  
+2026-04-27T20:12:16.056507275Z [inf]    [2m2026-04-27T20:12:16.028792Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.056510357Z [inf]  [0m
+2026-04-27T20:12:16.056513199Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.056515973Z [inf]  
+2026-04-27T20:12:16.056520674Z [inf]    [2m2026-04-27T20:12:16.028803Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.056524073Z [inf]  [0m
+2026-04-27T20:12:16.056526839Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.056529562Z [inf]  
+2026-04-27T20:12:16.056532256Z [inf]    [2m2026-04-27T20:12:16.028848Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.056534947Z [inf]  [0m
+2026-04-27T20:12:16.056539075Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.056542155Z [inf]  
+2026-04-27T20:12:16.056544732Z [inf]    [2m2026-04-27T20:12:16.029008Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:16.056547458Z [inf]  [0m
+2026-04-27T20:12:16.057478181Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:16.057483647Z [inf]  
+2026-04-27T20:12:35.823304702Z [inf]  
+2026-04-27T20:12:35.823312522Z [inf]    [2m2026-04-27T20:12:29.222763Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.823316948Z [inf]  [0m
+2026-04-27T20:12:35.823319625Z [inf]    [2m2026-04-27T20:12:29.222260Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.823322868Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.823324685Z [inf]  [0m
+2026-04-27T20:12:35.823327967Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.823330901Z [inf]  
+2026-04-27T20:12:35.823334010Z [inf]    [2m2026-04-27T20:12:29.222259Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.823336666Z [inf]  [0m
+2026-04-27T20:12:35.823339978Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.823342586Z [inf]  
+2026-04-27T20:12:35.823345397Z [inf]    [2m2026-04-27T20:12:29.222259Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.823348060Z [inf]  [0m
+2026-04-27T20:12:35.823350754Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.823353341Z [inf]  
+2026-04-27T20:12:35.823355906Z [inf]    [2m2026-04-27T20:12:29.222712Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.823358576Z [inf]  [0m
+2026-04-27T20:12:35.823361624Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.825133673Z [inf]  
+2026-04-27T20:12:35.825137172Z [inf]    [2m2026-04-27T20:12:29.222785Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.825140402Z [inf]  [0m
+2026-04-27T20:12:35.825144231Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.825147638Z [inf]  
+2026-04-27T20:12:35.825152504Z [inf]    [2m2026-04-27T20:12:29.223159Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.825156222Z [inf]  [0m
+2026-04-27T20:12:35.825159579Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.825162945Z [inf]  
+2026-04-27T20:12:35.825166015Z [inf]    [2m2026-04-27T20:12:29.223202Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.825170082Z [inf]  [0m
+2026-04-27T20:12:35.825173039Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.825175945Z [inf]  
+2026-04-27T20:12:35.825179132Z [inf]    [2m2026-04-27T20:12:29.223261Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.825182493Z [inf]  [0m
+2026-04-27T20:12:35.825185863Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.825189828Z [inf]  
+2026-04-27T20:12:35.825193756Z [inf]    [2m2026-04-27T20:12:29.223395Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.825196915Z [inf]  [0m
+2026-04-27T20:12:35.827010284Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.827015759Z [inf]  
+2026-04-27T20:12:35.827019768Z [err]  
+2026-04-27T20:12:35.827022773Z [err]  thread 'main' (1) panicked at src/app_data/db.rs:45:10:
+2026-04-27T20:12:35.827027474Z [err]  Failed to create db pool: Error(Some("could not translate host name \"db\" to address: Name or service not known\n"))
+2026-04-27T20:12:35.827031065Z [err]  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-04-27T20:12:35.827034525Z [inf]    [2m2026-04-27T20:12:33.735400Z[0m [32m INFO[0m [1;32maredl_backend[0m[32m: [32mInitializing...[0m
+2026-04-27T20:12:35.827039125Z [inf]      [2;3mat[0m src/main.rs:88
+2026-04-27T20:12:35.827042543Z [inf]  
+2026-04-27T20:12:35.827045893Z [inf]    [2m2026-04-27T20:12:33.789408Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.827049279Z [inf]  [0m
+2026-04-27T20:12:35.827053063Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.827056218Z [inf]  
+2026-04-27T20:12:35.827060389Z [inf]    [2m2026-04-27T20:12:33.789399Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.827063460Z [inf]  [0m
+2026-04-27T20:12:35.827066811Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.827070192Z [inf]  
+2026-04-27T20:12:35.827073502Z [inf]    [2m2026-04-27T20:12:33.789400Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.827077953Z [inf]  [0m
+2026-04-27T20:12:35.827081144Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.829345285Z [inf]  [0m
+2026-04-27T20:12:35.829345825Z [inf]  
+2026-04-27T20:12:35.829352064Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.829361368Z [inf]    [2m2026-04-27T20:12:33.790020Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.829361917Z [inf]  
+2026-04-27T20:12:35.829364552Z [inf]  [0m
+2026-04-27T20:12:35.829367565Z [inf]  [0m
+2026-04-27T20:12:35.829370417Z [inf]    [2m2026-04-27T20:12:33.789997Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.829373288Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.829376647Z [inf]  
+2026-04-27T20:12:35.829377274Z [inf]  
+2026-04-27T20:12:35.829380254Z [inf]  [0m
+2026-04-27T20:12:35.829383852Z [inf]    [2m2026-04-27T20:12:33.790372Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.829385606Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.829389706Z [inf]    [2m2026-04-27T20:12:33.789959Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.829390693Z [inf]    [2m2026-04-27T20:12:33.790356Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.829392306Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.829396380Z [inf]  
+2026-04-27T20:12:35.829396564Z [inf]  [0m
+2026-04-27T20:12:35.830857146Z [inf]    [2m2026-04-27T20:12:34.190192Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.830857924Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.830862424Z [inf]  
+2026-04-27T20:12:35.830868125Z [inf]    [2m2026-04-27T20:12:33.790407Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.830869933Z [inf]  [0m
+2026-04-27T20:12:35.830872653Z [inf]  [0m
+2026-04-27T20:12:35.830877591Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.830879055Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.830882541Z [inf]  
+2026-04-27T20:12:35.830886924Z [inf]  
+2026-04-27T20:12:35.830888227Z [inf]    [2m2026-04-27T20:12:33.790687Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.830893690Z [inf]  [0m
+2026-04-27T20:12:35.830894818Z [inf]    [2m2026-04-27T20:12:34.190192Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.830897485Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.830902500Z [inf]  [0m
+2026-04-27T20:12:35.830904987Z [inf]  
+2026-04-27T20:12:35.830909198Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.830913495Z [inf]  
+2026-04-27T20:12:35.830917675Z [inf]    [2m2026-04-27T20:12:34.190192Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.832936212Z [inf]  
+2026-04-27T20:12:35.832943450Z [inf]    [2m2026-04-27T20:12:34.190874Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.832968270Z [inf]  [0m
+2026-04-27T20:12:35.832973833Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.832976964Z [inf]  
+2026-04-27T20:12:35.832980221Z [inf]    [2m2026-04-27T20:12:34.190583Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.832983117Z [inf]  [0m
+2026-04-27T20:12:35.832986311Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.832989291Z [inf]  
+2026-04-27T20:12:35.832992230Z [inf]    [2m2026-04-27T20:12:34.190637Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.832995085Z [inf]  [0m
+2026-04-27T20:12:35.832998993Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.833002140Z [inf]  
+2026-04-27T20:12:35.833004948Z [inf]    [2m2026-04-27T20:12:34.190638Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.833007686Z [inf]  [0m
+2026-04-27T20:12:35.833010505Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.833013288Z [inf]  
+2026-04-27T20:12:35.833016328Z [inf]    [2m2026-04-27T20:12:34.190871Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.833019694Z [inf]  [0m
+2026-04-27T20:12:35.833022466Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834757597Z [inf]  [0m
+2026-04-27T20:12:35.834762196Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834768852Z [inf]  
+2026-04-27T20:12:35.834772239Z [inf]    [2m2026-04-27T20:12:34.191013Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.834775383Z [inf]  [0m
+2026-04-27T20:12:35.834778544Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834782218Z [inf]  
+2026-04-27T20:12:35.834785434Z [inf]    [2m2026-04-27T20:12:34.191181Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.834789033Z [inf]  [0m
+2026-04-27T20:12:35.834792419Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834795676Z [inf]  
+2026-04-27T20:12:35.834801574Z [inf]    [2m2026-04-27T20:12:34.990914Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.834805461Z [inf]  [0m
+2026-04-27T20:12:35.834808736Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834813099Z [inf]  
+2026-04-27T20:12:35.834816202Z [inf]    [2m2026-04-27T20:12:34.990935Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.834819345Z [inf]  [0m
+2026-04-27T20:12:35.834823450Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.834826923Z [inf]  
+2026-04-27T20:12:35.834830756Z [inf]    [2m2026-04-27T20:12:34.990901Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836397272Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.836401157Z [inf]  
+2026-04-27T20:12:35.836407532Z [inf]    [2m2026-04-27T20:12:34.991742Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836409578Z [inf]  
+2026-04-27T20:12:35.836416006Z [inf]    [2m2026-04-27T20:12:34.991371Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836419748Z [inf]  [0m
+2026-04-27T20:12:35.836424330Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.836427629Z [inf]  
+2026-04-27T20:12:35.836431398Z [inf]    [2m2026-04-27T20:12:34.991696Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836434915Z [inf]  [0m
+2026-04-27T20:12:35.836446352Z [inf]  [0m
+2026-04-27T20:12:35.836449828Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.836455963Z [inf]  
+2026-04-27T20:12:35.836459499Z [inf]    [2m2026-04-27T20:12:34.991366Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836464239Z [inf]  [0m
+2026-04-27T20:12:35.836468917Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.836472775Z [inf]  
+2026-04-27T20:12:35.836476282Z [inf]    [2m2026-04-27T20:12:34.991371Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.836481145Z [inf]  [0m
+2026-04-27T20:12:35.836484746Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.837346012Z [inf]  [0m
+2026-04-27T20:12:35.837350315Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.837353539Z [inf]  
+2026-04-27T20:12:35.837357896Z [inf]    [2m2026-04-27T20:12:34.991754Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.837361216Z [inf]  [0m
+2026-04-27T20:12:35.837364713Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.837369459Z [inf]  
+2026-04-27T20:12:35.837373971Z [inf]    [2m2026-04-27T20:12:34.991993Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:35.837378285Z [inf]  [0m
+2026-04-27T20:12:35.837381544Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:35.837385331Z [inf]  
+2026-04-27T20:12:36.655501865Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.655509509Z [inf]  
+2026-04-27T20:12:36.655515423Z [inf]    [2m2026-04-27T20:12:36.650958Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.655515791Z [inf]    [2m2026-04-27T20:12:36.651456Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.655519791Z [inf]  [0m
+2026-04-27T20:12:36.655523149Z [inf]  [0m
+2026-04-27T20:12:36.655524777Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.655528786Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.655530374Z [inf]  
+2026-04-27T20:12:36.655533476Z [inf]    [2m2026-04-27T20:12:36.650958Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.655536203Z [inf]  [0m
+2026-04-27T20:12:36.655538907Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.655541768Z [inf]  
+2026-04-27T20:12:36.655544488Z [inf]    [2m2026-04-27T20:12:36.650958Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.655547201Z [inf]  [0m
+2026-04-27T20:12:36.655550172Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.655553005Z [inf]  
+2026-04-27T20:12:36.655555732Z [inf]    [2m2026-04-27T20:12:36.651441Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.655558871Z [inf]  [0m
+2026-04-27T20:12:36.657434021Z [inf]  
+2026-04-27T20:12:36.657437753Z [inf]    [2m2026-04-27T20:12:36.651514Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.657440884Z [inf]  [0m
+2026-04-27T20:12:36.657445604Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.657449401Z [inf]  
+2026-04-27T20:12:36.657453011Z [inf]    [2m2026-04-27T20:12:36.651732Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.657456573Z [inf]  [0m
+2026-04-27T20:12:36.657460305Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.657464298Z [inf]  
+2026-04-27T20:12:36.657467691Z [inf]    [2m2026-04-27T20:12:36.651763Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.657471063Z [inf]  [0m
+2026-04-27T20:12:36.657474438Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.657477617Z [inf]  
+2026-04-27T20:12:36.657481074Z [inf]    [2m2026-04-27T20:12:36.651807Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.657484028Z [inf]  [0m
+2026-04-27T20:12:36.657486974Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.657489948Z [inf]  
+2026-04-27T20:12:36.657494409Z [inf]    [2m2026-04-27T20:12:36.651979Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:36.657497230Z [inf]  [0m
+2026-04-27T20:12:36.659254575Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:36.659257920Z [inf]  
+2026-04-27T20:12:39.914076751Z [inf]    [2m2026-04-27T20:12:39.910799Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.914076922Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.914084890Z [inf]  
+2026-04-27T20:12:39.914090125Z [inf]    [2m2026-04-27T20:12:39.911171Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.914094660Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.914095417Z [inf]  [0m
+2026-04-27T20:12:39.914102463Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.914103537Z [inf]  
+2026-04-27T20:12:39.914108143Z [inf]    [2m2026-04-27T20:12:39.910798Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.914112162Z [inf]  [0m
+2026-04-27T20:12:39.914123289Z [inf]    [2m2026-04-27T20:12:39.910799Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.914127263Z [inf]  [0m
+2026-04-27T20:12:39.914131313Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.914134992Z [inf]  
+2026-04-27T20:12:39.914142969Z [inf]  [0m
+2026-04-27T20:12:39.916051434Z [inf]  
+2026-04-27T20:12:39.916055422Z [inf]    [2m2026-04-27T20:12:39.911246Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.916061515Z [inf]  [0m
+2026-04-27T20:12:39.916068300Z [inf]  
+2026-04-27T20:12:39.916071559Z [inf]    [2m2026-04-27T20:12:39.911446Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.916078727Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.916081967Z [inf]  
+2026-04-27T20:12:39.916133535Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:39.916137500Z [inf]  
+2026-04-27T20:12:39.916140706Z [inf]    [2m2026-04-27T20:12:39.911464Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.916143768Z [inf]  [0m
+2026-04-27T20:12:39.916149923Z [inf]  
+2026-04-27T20:12:39.916153302Z [inf]    [2m2026-04-27T20:12:39.911660Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:39.917829942Z [inf]  
+2026-04-27T20:12:46.379808657Z [inf]    [2m2026-04-27T20:12:46.375048Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.379812899Z [inf]  [0m
+2026-04-27T20:12:46.379817138Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.379824216Z [inf]    [2m2026-04-27T20:12:46.374642Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.379832365Z [inf]  [0m
+2026-04-27T20:12:46.379836603Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.379852760Z [inf]  
+2026-04-27T20:12:46.379860597Z [inf]  [0m
+2026-04-27T20:12:46.379864388Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.379868057Z [inf]  
+2026-04-27T20:12:46.379875637Z [inf]  [0m
+2026-04-27T20:12:46.379881614Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.379885012Z [inf]  
+2026-04-27T20:12:46.379891910Z [inf]  [0m
+2026-04-27T20:12:46.379895495Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.381674096Z [inf]  
+2026-04-27T20:12:46.381678567Z [inf]    [2m2026-04-27T20:12:46.375104Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.381681477Z [inf]  [0m
+2026-04-27T20:12:46.381684337Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.381687487Z [inf]  
+2026-04-27T20:12:46.381690779Z [inf]    [2m2026-04-27T20:12:46.375369Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.381694208Z [inf]  [0m
+2026-04-27T20:12:46.381696977Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.381699555Z [inf]  
+2026-04-27T20:12:46.381702323Z [inf]    [2m2026-04-27T20:12:46.375380Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.381705189Z [inf]  [0m
+2026-04-27T20:12:46.381707994Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.381711012Z [inf]  
+2026-04-27T20:12:46.381713605Z [inf]    [2m2026-04-27T20:12:46.375424Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.381719711Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.381722235Z [inf]  
+2026-04-27T20:12:46.381725055Z [inf]    [2m2026-04-27T20:12:46.375594Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:12:46.381727598Z [inf]  [0m
+2026-04-27T20:12:46.383447653Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:12:46.383454671Z [inf]  
+2026-04-27T20:13:06.427478140Z [inf]    [2m2026-04-27T20:13:01.186246Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.427481425Z [inf]  [0m
+2026-04-27T20:13:06.427484551Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.427489118Z [inf]  
+2026-04-27T20:13:06.427492376Z [inf]    [2m2026-04-27T20:13:01.194723Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.427495608Z [inf]  [0m
+2026-04-27T20:13:06.427499310Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.427503162Z [inf]  
+2026-04-27T20:13:06.427506074Z [inf]    [2m2026-04-27T20:13:01.259265Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.427508833Z [inf]  [0m
+2026-04-27T20:13:06.427512261Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.427515505Z [inf]  
+2026-04-27T20:13:06.427519943Z [inf]    [2m2026-04-27T20:13:03.188420Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.427522912Z [inf]  [0m
+2026-04-27T20:13:06.427525840Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.427528833Z [inf]  
+2026-04-27T20:13:06.427532116Z [inf]    [2m2026-04-27T20:13:03.197054Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.427535120Z [inf]  [0m
+2026-04-27T20:13:06.427540671Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.428609046Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.428616102Z [inf]  
+2026-04-27T20:13:06.428619718Z [inf]    [2m2026-04-27T20:13:05.372693Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.428623168Z [inf]  [0m
+2026-04-27T20:13:06.428626774Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.428631028Z [inf]  
+2026-04-27T20:13:06.428632987Z [inf]  
+2026-04-27T20:13:06.428636913Z [inf]    [2m2026-04-27T20:13:03.261258Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.428640306Z [inf]  [0m
+2026-04-27T20:13:06.428643756Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.428646727Z [inf]  
+2026-04-27T20:13:06.428649628Z [err]  
+2026-04-27T20:13:06.428652318Z [err]  thread 'main' (1) panicked at src/app_data/db.rs:45:10:
+2026-04-27T20:13:06.428655106Z [err]  Failed to create db pool: Error(Some("could not translate host name \"db\" to address: Name or service not known\n"))
+2026-04-27T20:13:06.428657864Z [err]  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+2026-04-27T20:13:06.428660995Z [inf]    [2m2026-04-27T20:13:04.213038Z[0m [32m INFO[0m [1;32maredl_backend[0m[32m: [32mInitializing...[0m
+2026-04-27T20:13:06.428663601Z [inf]      [2;3mat[0m src/main.rs:88
+2026-04-27T20:13:06.428666229Z [inf]  
+2026-04-27T20:13:06.428669134Z [inf]    [2m2026-04-27T20:13:05.372692Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.428671976Z [inf]  [0m
+2026-04-27T20:13:06.429993054Z [inf]    [2m2026-04-27T20:13:05.372699Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.430000124Z [inf]  [0m
+2026-04-27T20:13:06.430004001Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.430008513Z [inf]  
+2026-04-27T20:13:06.430012458Z [inf]    [2m2026-04-27T20:13:05.373200Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.430016489Z [inf]  [0m
+2026-04-27T20:13:06.430019951Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.430023181Z [inf]  
+2026-04-27T20:13:06.430026719Z [inf]    [2m2026-04-27T20:13:05.373234Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.430030631Z [inf]  [0m
+2026-04-27T20:13:06.430033898Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.430037139Z [inf]  
+2026-04-27T20:13:06.430041415Z [inf]    [2m2026-04-27T20:13:05.373239Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.430044622Z [inf]  [0m
+2026-04-27T20:13:06.430047951Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.430051878Z [inf]  
+2026-04-27T20:13:06.430055207Z [inf]    [2m2026-04-27T20:13:05.373501Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.430058263Z [inf]  [0m
+2026-04-27T20:13:06.430061576Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.431580746Z [inf]  
+2026-04-27T20:13:06.431587946Z [inf]    [2m2026-04-27T20:13:05.373558Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.431591921Z [inf]  [0m
+2026-04-27T20:13:06.431595904Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.431599386Z [inf]  
+2026-04-27T20:13:06.431604418Z [inf]    [2m2026-04-27T20:13:05.373595Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.431608110Z [inf]  [0m
+2026-04-27T20:13:06.431611752Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.431615986Z [inf]  
+2026-04-27T20:13:06.431627763Z [inf]    [2m2026-04-27T20:13:05.373751Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.431631848Z [inf]  [0m
+2026-04-27T20:13:06.431635174Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.431638332Z [inf]  
+2026-04-27T20:13:06.431641655Z [inf]    [2m2026-04-27T20:13:05.773384Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.431645349Z [inf]  [0m
+2026-04-27T20:13:06.431649280Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.431653004Z [inf]  
+2026-04-27T20:13:06.431656592Z [inf]    [2m2026-04-27T20:13:05.773403Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.431660267Z [inf]  [0m
+2026-04-27T20:13:06.433706442Z [inf]  
+2026-04-27T20:13:06.433716349Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.433716828Z [inf]    [2m2026-04-27T20:13:05.773947Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.433722223Z [inf]  
+2026-04-27T20:13:06.433725875Z [inf]    [2m2026-04-27T20:13:05.773403Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.433728998Z [inf]  [0m
+2026-04-27T20:13:06.433731935Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.433734826Z [inf]  
+2026-04-27T20:13:06.433737498Z [inf]    [2m2026-04-27T20:13:05.773687Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.433740232Z [inf]  [0m
+2026-04-27T20:13:06.433743073Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.433745790Z [inf]  
+2026-04-27T20:13:06.433748773Z [inf]    [2m2026-04-27T20:13:05.773704Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.433751601Z [inf]  [0m
+2026-04-27T20:13:06.433755708Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.433758371Z [inf]  
+2026-04-27T20:13:06.433761130Z [inf]    [2m2026-04-27T20:13:05.773723Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.433763810Z [inf]  [0m
+2026-04-27T20:13:06.433766422Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.435686962Z [inf]  [0m
+2026-04-27T20:13:06.435691108Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.435694295Z [inf]  
+2026-04-27T20:13:06.435697259Z [inf]    [2m2026-04-27T20:13:05.774038Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.435700139Z [inf]  [0m
+2026-04-27T20:13:06.435702882Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.435705497Z [inf]  
+2026-04-27T20:13:06.435708138Z [inf]    [2m2026-04-27T20:13:05.774087Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.435710776Z [inf]  [0m
+2026-04-27T20:13:06.435713422Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.435715999Z [inf]  
+2026-04-27T20:13:06.435718498Z [inf]    [2m2026-04-27T20:13:05.774193Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.435721039Z [inf]  [0m
+2026-04-27T20:13:06.435723656Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.435726144Z [inf]  
+2026-04-27T20:13:06.578527377Z [inf]    [2m2026-04-27T20:13:06.574087Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.578534124Z [inf]  [0m
+2026-04-27T20:13:06.578538723Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.578542478Z [inf]  
+2026-04-27T20:13:06.578545794Z [inf]    [2m2026-04-27T20:13:06.574087Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.578549136Z [inf]  [0m
+2026-04-27T20:13:06.578552712Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.578556108Z [inf]  
+2026-04-27T20:13:06.578559554Z [inf]    [2m2026-04-27T20:13:06.574087Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.578563279Z [inf]  [0m
+2026-04-27T20:13:06.578566834Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.578570697Z [inf]  
+2026-04-27T20:13:06.578574154Z [inf]    [2m2026-04-27T20:13:06.574474Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.578577248Z [inf]  [0m
+2026-04-27T20:13:06.578580427Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.578583644Z [inf]  
+2026-04-27T20:13:06.578586877Z [inf]    [2m2026-04-27T20:13:06.574491Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.578591582Z [inf]  [0m
+2026-04-27T20:13:06.578594972Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.580788878Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.580795045Z [inf]  
+2026-04-27T20:13:06.580799711Z [inf]    [2m2026-04-27T20:13:06.574823Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.580804553Z [inf]  [0m
+2026-04-27T20:13:06.580809978Z [inf]  
+2026-04-27T20:13:06.580818302Z [inf]    [2m2026-04-27T20:13:06.574521Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.580819806Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.580825579Z [inf]  
+2026-04-27T20:13:06.580825682Z [inf]  [0m
+2026-04-27T20:13:06.580831278Z [inf]    [2m2026-04-27T20:13:06.574869Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.580831544Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.580836447Z [inf]  [0m
+2026-04-27T20:13:06.580837189Z [inf]  
+2026-04-27T20:13:06.580842162Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.580842847Z [inf]    [2m2026-04-27T20:13:06.574743Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.580847229Z [inf]  
+2026-04-27T20:13:06.580848010Z [inf]  [0m
+2026-04-27T20:13:06.580850675Z [inf]    [2m2026-04-27T20:13:06.575035Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:06.580853610Z [inf]  [0m
+2026-04-27T20:13:06.582925362Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:06.582928673Z [inf]  
+2026-04-27T20:13:08.427902059Z [inf]  [0m
+2026-04-27T20:13:08.427906866Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.427911382Z [inf]  
+2026-04-27T20:13:08.427915944Z [inf]    [2m2026-04-27T20:13:08.230265Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.427920371Z [inf]  [0m
+2026-04-27T20:13:08.427925254Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.427925774Z [inf]    [2m2026-04-27T20:13:08.230272Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.427933772Z [inf]  [0m
+2026-04-27T20:13:08.427938260Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.427951061Z [inf]    [2m2026-04-27T20:13:08.229829Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.427954729Z [inf]  [0m
+2026-04-27T20:13:08.427957909Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.427961272Z [inf]  
+2026-04-27T20:13:08.427968403Z [inf]  [0m
+2026-04-27T20:13:08.427978184Z [inf]    [2m2026-04-27T20:13:08.229829Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.429560156Z [inf]  
+2026-04-27T20:13:08.429566498Z [inf]  
+2026-04-27T20:13:08.429572830Z [inf]  [0m
+2026-04-27T20:13:08.429574449Z [inf]    [2m2026-04-27T20:13:08.230585Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.429579261Z [inf]  [0m
+2026-04-27T20:13:08.429583899Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.429588341Z [inf]  
+2026-04-27T20:13:08.429592520Z [inf]    [2m2026-04-27T20:13:08.230606Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.429601209Z [inf]  [0m
+2026-04-27T20:13:08.429605291Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.429609356Z [inf]  
+2026-04-27T20:13:08.429614017Z [inf]    [2m2026-04-27T20:13:08.230644Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.429618586Z [inf]  [0m
+2026-04-27T20:13:08.429624320Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.429625674Z [inf]  
+2026-04-27T20:13:08.429630271Z [inf]    [2m2026-04-27T20:13:08.230284Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:08.431775396Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:08.431778526Z [inf]  
+2026-04-27T20:13:11.490197451Z [inf]  [0m
+2026-04-27T20:13:11.490201399Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.490204956Z [inf]  
+2026-04-27T20:13:11.490208095Z [inf]    [2m2026-04-27T20:13:11.484482Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.490212576Z [inf]  [0m
+2026-04-27T20:13:11.490215921Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.490219054Z [inf]  
+2026-04-27T20:13:11.490222156Z [inf]    [2m2026-04-27T20:13:11.484482Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.490225971Z [inf]  [0m
+2026-04-27T20:13:11.490231057Z [inf]  
+2026-04-27T20:13:11.490233164Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.490246330Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.490260021Z [inf]  [0m
+2026-04-27T20:13:11.492144370Z [inf]  
+2026-04-27T20:13:11.492152281Z [inf]    [2m2026-04-27T20:13:11.484899Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.492156448Z [inf]  [0m
+2026-04-27T20:13:11.492161551Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.492168523Z [inf]    [2m2026-04-27T20:13:11.485059Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.492172009Z [inf]  [0m
+2026-04-27T20:13:11.492175559Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.492182412Z [inf]    [2m2026-04-27T20:13:11.485112Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.492186486Z [inf]  [0m
+2026-04-27T20:13:11.492193518Z [inf]  
+2026-04-27T20:13:11.492199422Z [inf]    [2m2026-04-27T20:13:11.485174Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:11.492202771Z [inf]  [0m
+2026-04-27T20:13:11.492206092Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.492209473Z [inf]  
+2026-04-27T20:13:11.492222627Z [inf]  [0m
+2026-04-27T20:13:11.494070004Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:11.494075629Z [inf]  
+2026-04-27T20:13:17.952897772Z [inf]    [2m2026-04-27T20:13:17.946474Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.952905533Z [inf]  [0m
+2026-04-27T20:13:17.952909563Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:17.952913280Z [inf]  
+2026-04-27T20:13:17.952917039Z [inf]    [2m2026-04-27T20:13:17.946505Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.952922410Z [inf]  [0m
+2026-04-27T20:13:17.952927591Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:17.952935920Z [inf]    [2m2026-04-27T20:13:17.946474Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.952940188Z [inf]  [0m
+2026-04-27T20:13:17.952958016Z [inf]    [2m2026-04-27T20:13:17.946901Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.952963973Z [inf]  [0m
+2026-04-27T20:13:17.952974087Z [inf]  
+2026-04-27T20:13:17.952978475Z [inf]    [2m2026-04-27T20:13:17.946975Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.952983229Z [inf]  [0m
+2026-04-27T20:13:17.955002713Z [inf]  
+2026-04-27T20:13:17.955008953Z [inf]    [2m2026-04-27T20:13:17.947220Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.955014757Z [inf]  [0m
+2026-04-27T20:13:17.955014865Z [inf]  
+2026-04-27T20:13:17.955020025Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:17.955022217Z [inf]    [2m2026-04-27T20:13:17.947025Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.955026267Z [inf]  
+2026-04-27T20:13:17.955028949Z [inf]  [0m
+2026-04-27T20:13:17.955033468Z [inf]    [2m2026-04-27T20:13:17.947419Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.955034241Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:17.955038339Z [inf]  [0m
+2026-04-27T20:13:17.955044357Z [inf]    [2m2026-04-27T20:13:17.947161Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.955047252Z [inf]  [0m
+2026-04-27T20:13:17.955053164Z [inf]  
+2026-04-27T20:13:17.955056057Z [inf]    [2m2026-04-27T20:13:17.947181Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:17.955058922Z [inf]  [0m
+2026-04-27T20:13:17.956463070Z [inf]  
+2026-04-27T20:13:37.955118749Z [inf]    [2m2026-04-27T20:13:31.107743Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.955129505Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.955140011Z [inf]    [2m2026-04-27T20:13:31.107278Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.955144062Z [inf]  [0m
+2026-04-27T20:13:37.955147537Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.957296630Z [inf]  
+2026-04-27T20:13:37.957324907Z [inf]    [2m2026-04-27T20:13:31.107991Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.957342774Z [inf]  [0m
+2026-04-27T20:13:37.957350319Z [inf]  
+2026-04-27T20:13:37.957371057Z [inf]  [0m
+2026-04-27T20:13:37.959203152Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.959239987Z [inf]  
+2026-04-27T20:13:37.959266973Z [inf]  
+2026-04-27T20:13:37.959270251Z [inf]    [2m2026-04-27T20:13:34.791704Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.960920837Z [inf]  
+2026-04-27T20:13:37.960967530Z [inf]    [2m2026-04-27T20:13:34.792562Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.960970519Z [inf]  [0m
+2026-04-27T20:13:37.960984108Z [inf]  [0m
+2026-04-27T20:13:37.963805321Z [inf]    [2m2026-04-27T20:13:34.792617Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.963807601Z [inf]    [2m2026-04-27T20:13:35.192444Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.963809738Z [inf]  [0m
+2026-04-27T20:13:37.963825709Z [inf]  
+2026-04-27T20:13:37.963832947Z [inf]  [0m
+2026-04-27T20:13:37.963845702Z [inf]  [0m
+2026-04-27T20:13:37.965860741Z [inf]    [2m2026-04-27T20:13:35.193654Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.965870778Z [inf]  [0m
+2026-04-27T20:13:37.965879478Z [inf]    [2m2026-04-27T20:13:35.192911Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.965882538Z [inf]  [0m
+2026-04-27T20:13:37.965902451Z [inf]    [2m2026-04-27T20:13:35.193366Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.965910833Z [inf]  
+2026-04-27T20:13:37.968088973Z [inf]  [0m
+2026-04-27T20:13:37.968094981Z [inf]  [0m
+2026-04-27T20:13:37.968108116Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.968122624Z [inf]  
+2026-04-27T20:13:37.968142735Z [inf]  
+2026-04-27T20:13:37.968146929Z [inf]    [2m2026-04-27T20:13:35.193975Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.970182234Z [inf]    [2m2026-04-27T20:13:35.994174Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.970210603Z [inf]    [2m2026-04-27T20:13:35.993773Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.971969028Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.971979123Z [inf]  [0m
+2026-04-27T20:13:37.971983946Z [inf]    [2m2026-04-27T20:13:37.646340Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.971988658Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.972005461Z [inf]    [2m2026-04-27T20:13:35.994264Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.972021050Z [inf]    [2m2026-04-27T20:13:35.994434Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.972025196Z [inf]  [0m
+2026-04-27T20:13:37.973858853Z [inf]    [2m2026-04-27T20:13:37.646777Z[0m [31mERROR[0m [1;31mr2d2[0m[31m: [31mcould not translate host name "db" to address: Name or service not known
+2026-04-27T20:13:37.976414173Z [inf]  
+2026-04-27T20:13:37.976420136Z [inf]  [0m
+2026-04-27T20:13:37.976431484Z [inf]  [0m
+2026-04-27T20:13:37.976434241Z [inf]      [2;3mat[0m /usr/local/cargo/registry/src/index.crates.io-1949cf8c6b5b557f/r2d2-0.8.10/src/lib.rs:121
+2026-04-27T20:13:37.976436808Z [inf]  

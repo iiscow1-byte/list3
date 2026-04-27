@@ -40,11 +40,12 @@ services:
       HOST: "0.0.0.0"
       PORT: ${API_PORT}
       DOCS_API_SERVER: ${DOCS_API_SERVER}
-      
+
       PEMONLIST_API_URL: https://pemonlist.com/api/player
 
       JWT_SECRET: /run/secrets/jwt_secret
 
+      DB_HOST: ${DB_ALIAS:-db}
       POSTGRES_USER: /run/secrets/postgres_user
       POSTGRES_PASSWORD: /run/secrets/postgres_password
 

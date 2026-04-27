@@ -3,6 +3,7 @@ use crate::get_secret;
 use diesel::r2d2::ConnectionManager;
 use diesel::{r2d2, PgConnection};
 use diesel_migrations::{EmbeddedMigrations, MigrationHarness};
+use std::env;
 use std::sync::Arc;
 
 #[cfg(test)]
@@ -33,10 +34,12 @@ impl DbAppState {
 }
 
 pub fn init_app_state() -> Arc<DbAppState> {
+    let db_host = env::var("DB_HOST").unwrap_or_else(|_| "db".to_string());
     let db_url = format!(
-        "postgres://{}:{}@db:5432/aredl",
+        "postgres://{}:{}@{}:5432/aredl",
         get_secret("POSTGRES_USER"),
-        get_secret("POSTGRES_PASSWORD")
+        get_secret("POSTGRES_PASSWORD"),
+        db_host
     );
     let manager = ConnectionManager::<PgConnection>::new(db_url);
     let pool = Pool::builder()
