@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git -C \"c:\\\\Users\\\\mdime\\\\Documents\\\\list3\" show --stat c33f730)",
+      "Bash(git -C \"c:\\\\Users\\\\mdime\\\\Documents\\\\list3\" log -1 --format=\"%H %s %ad\" --date=iso c33f730)",
+      "Bash(git -C \"c:\\\\Users\\\\mdime\\\\Documents\\\\list3\" rev-parse HEAD origin/main)",
+      "Bash(gh --version)",
+      "Bash(gh -C \"c:\\\\Users\\\\mdime\\\\Documents\\\\list3\" run list --branch main --limit 5 --json databaseId,name,status,conclusion,createdAt,headSha)"
+    ]
+  }
+}
