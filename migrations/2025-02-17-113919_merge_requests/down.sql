@@ -1,0 +1,3 @@
+DROP FUNCTION IF EXISTS merge_users;
+DROP TABLE IF EXISTS merge_logs;
+DROP TABLE IF EXISTS merge_requests;

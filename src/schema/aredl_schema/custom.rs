@@ -1,0 +1,234 @@
+// this should be used to declare things like views, which
+// diesel won't autogenerate in schema.rs
+
+use crate::schema::aredl::{
+    level_ldms, levels, levels_created, pack_levels, pack_tiers, packs, records,
+    submission_history, submissions, submissions_enabled,
+};
+use crate::schema::{clan_members, clans, users};
+
+// Fixing diesel missing public schema joins
+
+diesel::joinable!(levels -> users (publisher_id));
+diesel::joinable!(levels_created -> users (user_id));
+diesel::joinable!(records -> users (submitted_by));
+diesel::joinable!(submission_history -> users (reviewer_id));
+
+diesel::allow_tables_to_appear_in_same_query!(levels, users);
+diesel::allow_tables_to_appear_in_same_query!(levels, clans);
+diesel::allow_tables_to_appear_in_same_query!(levels, clan_members);
+diesel::allow_tables_to_appear_in_same_query!(levels_created, users);
+diesel::allow_tables_to_appear_in_same_query!(levels_created, clans);
+diesel::allow_tables_to_appear_in_same_query!(levels_created, clan_members);
+diesel::allow_tables_to_appear_in_same_query!(records, users);
+diesel::allow_tables_to_appear_in_same_query!(records, clans);
+diesel::allow_tables_to_appear_in_same_query!(records, clan_members);
+diesel::allow_tables_to_appear_in_same_query!(submission_history, users);
+
+diesel::table! {
+    aredl.position_history_full_view (affected_level) {
+        ord -> Int4,
+        affected_level -> Uuid,
+        position -> Nullable<Int4>,
+        moved -> Bool,
+        legacy -> Bool,
+        action_at -> Timestamptz,
+        cause -> Uuid,
+        pos_diff -> Nullable<Int4>,
+    }
+}
+
+diesel::joinable!(position_history_full_view -> levels (affected_level));
+
+diesel::allow_tables_to_appear_in_same_query!(levels, position_history_full_view,);
+
+diesel::table! {
+    aredl.packs_points (id) {
+        id -> Uuid,
+        name -> Varchar,
+        tier -> Uuid,
+        points -> Int4,
+    }
+}
+
+diesel::joinable!(packs_points -> pack_tiers (tier));
+diesel::joinable!(pack_levels -> packs_points (pack_id));
+
+diesel::table! {
+    aredl.user_leaderboard (user_id) {
+        rank -> Int4,
+        raw_rank -> Int4,
+        extremes_rank -> Int4,
+        country_rank -> Int4,
+        country_raw_rank -> Int4,
+        country_extremes_rank -> Int4,
+        user_id -> Uuid,
+        country -> Nullable<Int4>,
+        total_points -> Int4,
+        pack_points -> Int4,
+        hardest -> Nullable<Uuid>,
+        extremes -> Int4,
+        clan_id -> Nullable<Uuid>,
+    }
+}
+
+diesel::table! {
+    aredl.country_leaderboard (country) {
+        rank -> Int4,
+        extremes_rank -> Int4,
+        country -> Int4,
+        level_points -> Int4,
+        members_count -> Int4,
+        hardest -> Nullable<Uuid>,
+        extremes -> Int4
+    }
+}
+
+diesel::joinable!(user_leaderboard -> users (user_id));
+diesel::joinable!(user_leaderboard -> levels (hardest));
+diesel::joinable!(user_leaderboard -> clans (clan_id));
+diesel::joinable!(country_leaderboard -> levels (hardest));
+
+diesel::allow_tables_to_appear_in_same_query!(user_leaderboard, levels,);
+
+diesel::allow_tables_to_appear_in_same_query!(country_leaderboard, levels,);
+
+diesel::allow_tables_to_appear_in_same_query!(user_leaderboard, users,);
+
+diesel::allow_tables_to_appear_in_same_query!(user_leaderboard, clans,);
+
+diesel::table! {
+    aredl.completed_packs (user_id) {
+        user_id -> Uuid,
+        pack_id -> Uuid,
+    }
+}
+
+diesel::joinable!(completed_packs -> users (user_id));
+diesel::joinable!(completed_packs -> packs (pack_id));
+
+diesel::allow_tables_to_appear_in_same_query!(completed_packs, packs,);
+
+diesel::allow_tables_to_appear_in_same_query!(completed_packs, pack_tiers,);
+
+diesel::table! {
+    aredl.min_placement_country_records (id) {
+        id -> Uuid,
+        submission_id -> Uuid,
+        level_id -> Uuid,
+        submitted_by -> Uuid,
+        mobile -> Bool,
+        video_url -> Varchar,
+        is_verification -> Bool,
+        hide_video -> Bool,
+        achieved_at -> Timestamptz,
+        created_at -> Timestamptz,
+        updated_at -> Timestamptz,
+        country -> Int4,
+        order_pos -> Int4,
+    }
+}
+
+diesel::joinable!(min_placement_country_records -> users (submitted_by));
+diesel::joinable!(min_placement_country_records -> levels (level_id));
+
+diesel::allow_tables_to_appear_in_same_query!(min_placement_country_records, users,);
+
+diesel::allow_tables_to_appear_in_same_query!(min_placement_country_records, levels,);
+
+diesel::table! {
+    aredl.clans_leaderboard (clan_id) {
+        rank -> Int4,
+        extremes_rank -> Int4,
+        clan_id -> Uuid,
+        level_points -> Int4,
+        members_count -> Int4,
+        hardest -> Nullable<Uuid>,
+        extremes -> Int4
+    }
+}
+
+diesel::joinable!(clans_leaderboard -> levels (hardest));
+
+diesel::allow_tables_to_appear_in_same_query!(clans_leaderboard, levels,);
+
+diesel::allow_tables_to_appear_in_same_query!(clans_leaderboard, clans,);
+
+diesel::table! {
+    aredl.min_placement_clans_records (id) {
+        id -> Uuid,
+        submission_id -> Uuid,
+        level_id -> Uuid,
+        submitted_by -> Uuid,
+        mobile -> Bool,
+        video_url -> Varchar,
+        is_verification -> Bool,
+        hide_video -> Bool,
+        achieved_at -> Timestamptz,
+        created_at -> Timestamptz,
+        updated_at -> Timestamptz,
+        clan_id -> Uuid,
+        order_pos -> Int4,
+    }
+}
+
+diesel::joinable!(min_placement_clans_records -> users (submitted_by));
+diesel::joinable!(min_placement_clans_records -> levels (level_id));
+diesel::joinable!(min_placement_clans_records -> clans (clan_id));
+
+diesel::allow_tables_to_appear_in_same_query!(min_placement_clans_records, users,);
+
+diesel::allow_tables_to_appear_in_same_query!(min_placement_clans_records, levels,);
+
+diesel::allow_tables_to_appear_in_same_query!(min_placement_clans_records, clans,);
+
+diesel::joinable!(users -> level_ldms (id));
+
+diesel::allow_tables_to_appear_in_same_query!(users, submissions_enabled);
+diesel::allow_tables_to_appear_in_same_query!(users, level_ldms);
+diesel::allow_tables_to_appear_in_same_query!(users, submissions);
+
+diesel::table! {
+    aredl.submission_stats (day, reviewer_id) {
+        day -> Date,
+        reviewer_id -> Nullable<Uuid>,
+        submitted -> Int8,
+        accepted -> Int8,
+        denied -> Int8,
+        under_consideration -> Int8,
+    }
+}
+
+diesel::joinable!(submission_stats -> users (reviewer_id));
+diesel::allow_tables_to_appear_in_same_query!(submission_stats, users);
+
+diesel::table! {
+    aredl.submission_stats_leaderboard (reviewer_id) {
+        reviewer_id -> Uuid,
+        accepted -> Int8,
+        denied -> Int8,
+        under_consideration -> Int8,
+        total -> Int8,
+    }
+}
+
+diesel::table! {
+    aredl.record_totals (level_id) {
+        level_id -> Nullable<Uuid>,
+        records -> Int8,
+    }
+}
+
+diesel::joinable!(record_totals -> levels (level_id));
+diesel::allow_tables_to_appear_in_same_query!(record_totals, levels);
+
+diesel::table! {
+    aredl.submission_totals (level_id) {
+        level_id -> Nullable<Uuid>,
+        submissions -> Int8,
+        percent_of_queue -> Float8,
+    }
+}
+
+diesel::joinable!(submission_totals -> levels (level_id));
+diesel::allow_tables_to_appear_in_same_query!(submission_totals, levels);

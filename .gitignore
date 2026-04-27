@@ -1,0 +1,7 @@
+target
+secrets
+.idea
+.env
+.vscode
+.DS_Store
+docker-compose-api.yml
